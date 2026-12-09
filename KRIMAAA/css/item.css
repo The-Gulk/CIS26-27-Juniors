@@ -1,0 +1,75 @@
+:root {
+    /* --dark: #293938;
+        NEED 5 Colors */
+}
+
+/* BOX MODEL  RESET */
+* {
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+img{
+    max-width: 100%;
+    display:block;
+}
+
+/*---------------------------------------------------------
+    BASE TEXT PROPERTIES
+
+    body styles - fonts, font size, color, background
+    h1, h2, h3
+    a
+    a:hover
+--------------------------------------------------------- */
+
+/*---------------------------------------------------------
+    Flexbox - Navigation
+    Use flexbox layout rules
+    Put logo on one side
+    Links on other side
+    Get rid of ul bullets
+    a:hover
+    Turn Santa link into a button
+    position: sticky; top: 0; z-index: 0 < x
+--------------------------------------------------------- */
+
+/*---------------------------------------------------------
+    HERO Image
+    Cover from one side to the other
+    Use the same Hero on all pages
+    Add a gradient overlay so that text is easier to read
+--------------------------------------------------------- */
+
+/*---------------------------------------------------------
+    CSS Grid - Card Layout
+    ID of wishlist
+    A 3x3 grid
+    Each cell will hold a Card
+    Add a Card hover effect with animation
+-------------------------------------------------------- */
+
+/*---------------------------------------------------------
+    FLEXBOS - Graphics Strip
+    A visual strip with some of the Christmas graphics
+-------------------------------------------------------- */
+
+/*---------------------------------------------------------
+    ITEM TEMPLATE PAGE STUFF
+    2-column grid
+    Photo on one side
+    Details about item on the other
+-------------------------------------------------------- */
+
+/*---------------------------------------------------------
+    Felxbox + Grid -- Footer
+    .site-footer
+    .footer-columns will hold the grid
+    .footer-links
+    .copyright
+-------------------------------------------------------- */
+
+/*---------------------------------------------------------
+    Media Queries - Phones, Tablets, Desktops
+-------------------------------------------------------- */

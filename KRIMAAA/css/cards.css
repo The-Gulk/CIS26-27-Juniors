@@ -5,3 +5,18 @@
     max-width: 1150px;
     margin: 0 auto;
 }
+.card {
+    display: card;
+    
+}
+.nav {
+    position: fixed;
+    top:0;
+    left:0;
+    right:0;
+    z-index: 10;
+    display: flex;
+    gap:1.5rem;
+    padding: 1.25rem 2rem 3rem;
+    background: maroon
+}

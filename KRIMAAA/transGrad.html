@@ -12,7 +12,51 @@
         }
 
         .site-nav {
-            
+            position: fixed;
+            top:0;
+            left:0;
+            right:0;
+            z-index: 10;
+            display: flex;
+            gap:1.5rem;
+            padding: 1.25rem 2rem 3rem;
+            background: linear-gradient(
+                to bottom,
+                rgb(15 23 42 / 0.95) 0%,
+                rgb(15 23 42 / 0.6) 50%,
+                rgb(15 23 42 / 0) 100%
+            );
+        }
+
+        .site-nav a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .hero {
+            height:80vh;
+            background: url("images/photos/header.jpg") center / cover no-repeat;
+            mask-image: linear-gradient(to bottom, black 60%, transparent 100%)
+        }
+        .content {
+            padding: 2rem;
+        } 
+        .image-band {
+            height: 70vh;
+            background: linear-gradient(
+                to bottom,
+                rgb(244 241 234 / 1) 0%,
+                rgb(244 241 234 / 0) 25%,
+                rgb(30 41 59 / 0) 75%,
+                rgb(30 41 59 / 1) 100%,
+                url(images/photos/streetlight.jpg) center / cover no-repeat
+            );
+            z-index: 20;
+        }
+
+        .content.dark {
+            background: rgb(30 41 59 / 0);
+            color: black;
         }
     </style>
 </head>
@@ -28,6 +72,13 @@
     <section class="content">
         <h2>About</h2>
         <p>This is my regular page content.</p>
+    </section>
+    <div class="image-band">
+
+    </div>
+    <section class="content dark">
+        <h2>Projects</h2>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Impedit aut, iure ipsa at aspernatur assumenda reprehenderit, esse corrupti, amet illum qui error! Ut, molestias consequuntur. Assumenda laboriosam labore numquam excepturi!</p>
     </section>
 </body>
 </html>

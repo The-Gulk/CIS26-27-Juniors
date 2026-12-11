@@ -5,13 +5,14 @@ box-sizing: border-box;
 }
 body {
     display: grid;
-    grid-template-rows: 100px;
-    padding-top: 120px
+    grid-template-rows: auto;
+    background-color: rgb(133, 224, 255);
+    color:goldenrod;
+    text-align: center;
 }
 header{
-    display: grid;
-    justify-content: center;
-    grid-template-rows: auto;
+    display: flex;
+    padding-top: 300px;
     background-image: url("../images/photos/header.jpg") ;
 }
 .card-grid {
@@ -21,6 +22,9 @@ grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
 gap: 2rem;
 max-width: 1150px;
 margin: 0 auto;
+padding-top: 100px;
+border-color: blue;
+border-left: 10px;
 }
 .card{
 display: flex;
@@ -91,12 +95,15 @@ color:aliceblue;
     z-index: 10;
     display: flex;
     gap:1.5rem;
-    padding: 1.25rem 2rem 3rem;
+    padding: 1.25rem 2rem;
     background: maroon;
     justify-content: center;
 }
 
 .site-nav a {
-    
+    color: rgb(47, 255, 0);
     text-decoration: none;
+    font-size: x-large;
+    font-style: italic;
+    
 }

@@ -6,14 +6,24 @@ box-sizing: border-box;
 body {
     display: grid;
     grid-template-rows: auto;
-    background-color: rgb(133, 224, 255);
+    background-color: rgb(255, 183, 82);
     color:goldenrod;
     text-align: center;
 }
 header{
     display: flex;
-    padding-top: 300px;
-    background-image: url("../images/photos/header.jpg") ;
+    justify-content: center;
+    align-items: center;
+    height: 400px;
+    background-image: url("../images/photos/header.jpg");
+    mask-image: linear-gradient(to bottom, black 60%, transparent 100%)
+}
+header h1 {
+    text-align: center;
+    text-shadow: 5px 5px 5px white;
+    text-shadow: 4px -3px 2px white;
+    font-size: 5em;
+    color: rgb(13, 130, 194);
 }
 .card-grid {
 display: grid;
@@ -81,7 +91,7 @@ background-color: gold;
 color: darkblue;
 font-weight: bold;
 text-decoration: none;
-transition: background-color 0.8s;
+transition: 0.8s;
 }
 .button:hover{
 background-color: darkblue;

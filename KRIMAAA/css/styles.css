@@ -6,7 +6,7 @@ box-sizing: border-box;
 body {
     display: grid;
     grid-template-rows: auto;
-    background-color: #2d492d;
+    background-color: #205911;
     text-align: center;
 }
 header{

@@ -6,8 +6,7 @@ box-sizing: border-box;
 body {
     display: grid;
     grid-template-rows: auto;
-    background-color: rgb(255, 183, 82);
-    color:goldenrod;
+    background-color: #2d492d;
     text-align: center;
 }
 header{
@@ -32,19 +31,18 @@ grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
 gap: 2rem;
 max-width: 1150px;
 margin: 0 auto;
-padding-top: 100px;
-border-color: blue;
-border-left: 10px;
+padding-top: 50px;
 }
 .card{
 display: flex;
 flex-direction: column;
 overflow: hidden;
-background-color:rgb(255, 39, 32);
+background-color:#9b1309;
 border-radius: 14px;
 box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
 transition: transform 0.3s, box-shadow 0.3s;
-width: 300px
+width: 300px;
+border: 8px solid #D49A4E;
 }
 .card:hover{
 transform: translateY(-6px);
@@ -59,25 +57,25 @@ object-fit: cover; /* Every photo fills the same box */
 flex-grow: 1;
 display: flex;
 flex-direction: column;
-gap: 0.4rem;
-padding: 1.25rem, 1.5rem, 1.5rem;
-border-top: 6px solid darkblue;
+gap: 0.9rem;
+padding: 1.25rem 1.5rem 1.5rem;
+border-top: 6px solid #D49A4E;
 }
 .card h3{
 display:flex;
 font-size: 2rem;
-color: rgb(58, 254, 84);
+color: 	#E8E2D5;
 justify-content: space-around;
 }
 .price{
 display: flex;
 font-weight:bold;
 font-size: 1.25rem;
-color: rgb(34, 229, 0);
+color: #fdb04c;
 justify-content: space-around;
 }
 .description{
-color: rgb(0, 0, 246);
+color: #E8E2D5;
 display:flex;
 justify-content:space-around;
 }
@@ -86,92 +84,99 @@ display:inline-block;
 align-self:center;
 margin-top:auto;
 padding:0.65rem 1.5rem;
-border-radius: 999px;
-background-color: gold;
-color: darkblue;
+border-radius: 100px;
+border: 3px solid #000000;
+background-color: #D49A4E;
+color: #202820;
 font-weight: bold;
 text-decoration: none;
-transition: 0.8s;
+transition: 0.3s ease;
 }
 .button:hover{
-background-color: darkblue;
+background-color: #E8B966;
 color:aliceblue;
+transform: scale(1.15);
 }
+
 .site-nav {
     position: fixed;
-    top:0;
-    left:0;
-    right:0;
+    top: 0;
+    left: 0;
+    right: 0;
     z-index: 10;
     display: flex;
-    gap:1.5rem;
+    align-items: center;
+    justify-content: center;
+    gap: 3rem;
     padding: 1.25rem 2rem;
     background: maroon;
-    justify-content: center;
+    border-bottom: 4px solid goldenrod;
 }
+
 
 .site-nav a {
-    color: rgb(47, 255, 0);
-    text-decoration: none;
+    color: #72e84b;
     font-size: x-large;
     font-style: italic;
-    
+    transition: color 0.25s ease, transform 0.25s ease;
+    text-decoration: underline;
+    display: inline-block;
 }
 
+.site-nav a:hover {
+    color: #E8B966;
+    transform: translateY(-3px);
+    text-decoration: underline;
+}
+
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu-toggle {
+    display: none;
+}
+
+
+
 @media (max-width: 760px) {
+
     .site-nav {
         padding: 0.75rem 1rem;
-    }
-        
-
-
-    .item-detail {
-        grid-template-columns: 1fr;
-        gap: 1.5rem;
-        margin: 1.5rem 1rem;
-        padding: 1.5rem;
-    }
-
-    .footer-columns {
-        grid-template-columns: 1fr 1fr;
-    }
-
-    .footer-links {
-        grid-column: 1 / -1;
-        grid-row: 1;
-    }
-
-    .footer-columns > img {
-        width: 90px;
-    }
-
-    .graphics-strip img {
-        width: 80px;
-        height: 80px;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 0.75rem;
     }
 
     .js .menu-toggle {
         display: block;
         padding: 0.45rem 1rem;
-        border: 2px solid var(--color-light);
+        border: 2px solid #D49A4E;
         border-radius: 6px;
-        background:transparent;
-        color: var(--color-light);
-        font-family: var(--font-body);
+        background: transparent;
+        color: #E8E2D5;
         font-size: 1rem;
         cursor: pointer;
-    }   
+    }
 
     .js .nav-links {
-        display:none;
+        display: none;
         width: 100%;
+        flex-basis: 100%;
         flex-direction: column;
-        align-items: stretch;
+        align-items: center;
+        gap: 0.75rem;
         padding-bottom: 0.5rem;
     }
 
     .js .nav-links.open {
-        display:flex;
+        display: flex;
     }
 
     .js .nav-links .santa-link {
